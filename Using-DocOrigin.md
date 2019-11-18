@@ -1,4 +1,4 @@
-# Using DocOrigin
+## Using DocOrigin
 
 The documentation aims to cover off both technical reference material and also overall 'how to use' topics that cut across the nitty-gritty technical information. This is in an attempt to describe how the facilities can be used together to accomplish a commonly encountered goal.
 
