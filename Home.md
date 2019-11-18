@@ -1,7 +1,7 @@
 # Table of contents
 * [Using DocOrigin](Using-DocOrigin)
-* [Some paragraph](#paragraph1)
-  * [Sub paragraph](#subparagraph1)
+  * [Getting started](Getting-started)
+  * [License keys](License-keys)
 * [Using DocOrigin](Using-DocOrigin)
 
 ## This is the introduction <a name="introduction"></a>
